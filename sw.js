@@ -1,4 +1,4 @@
-const prefix='sf-garden-'+self.registration.scope+'-',cacheName=prefix+'21c3eec8ed35'
+const prefix='sf-garden-'+self.registration.scope+'-',cacheName=prefix+'a1bd2971245e'
 const assets=["again.mp3","anki-worker.js","app.css","bach.png","bloom.mp3","bundle.js","config.js","garden.mp3","icon-192.png","icon-512.png","index.html","manifest.webmanifest","pixel.woff2","query.js","sakura.png","sql.js","tap.mp3","yes.mp3"]
 const root=self.registration.scope
 self.addEventListener('install',event=>event.waitUntil((async()=>{
